@@ -263,7 +263,7 @@ I'm also interested in unusual handicaps:
 
 ## Personal announcements
 
-* (2026-07-31) I'm looking for Shogi (将棋) players in/around Lausanne
+* (2026-11-27) I'm looking for Shogi (将棋) players in/around Lausanne
 (Switzerland). My level is:
     * 5 kyū (ELO 1159) according to [81Dojo](https://81dojo.com/en/)
     * 8 kyū (ELO 1180) according to [FESA](https://fesashogi.eu/).
