@@ -17,7 +17,7 @@ This program fetches all [81Dojo](https://81dojo.com/) games played by you.
 
 ### Requirements
 
-* [Python](https://www.python.org/) 3.8+
+* [Python](https://www.python.org/) 3.10+
 * [MechanicalSoup](https://pypi.org/project/MechanicalSoup/) Python package
 * [Requests](https://pypi.org/project/requests/) Python package
 
@@ -70,7 +70,7 @@ Playground](https://play.mogproject.com/), etc.
 
 ### Requirements
 
-* [Python](https://www.python.org/) 3.8+
+* [Python](https://www.python.org/) 3.10+
 * [lxml](https://pypi.org/project/lxml/) Python package
 * [python-shogi](https://pypi.org/project/python-shogi/) Python package
 
@@ -101,7 +101,7 @@ Playground](https://play.mogproject.com/), etc.
 
 ### Requirements
 
-* [Python](https://www.python.org/) 3.8+
+* [Python](https://www.python.org/) 3.10+
 * [python-shogi](https://pypi.org/project/python-shogi/) Python package
 
 ### Usage
